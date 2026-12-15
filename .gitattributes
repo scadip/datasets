@@ -1,0 +1,13 @@
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+# Binary formats
+*.xlsx binary
+*.png binary
+
+# Keep data files out of GitHub language statistics
+*.csv linguist-generated
+*.xlsx linguist-generated

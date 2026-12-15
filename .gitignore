@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Spreadsheet lock and temp files
+~$*.xlsx
+.~lock.*#
+
+# Python
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/

@@ -1,0 +1,167 @@
+{
+  "fields": [
+    {
+      "name": "leagueid",
+      "type": "string",
+      "description": "Competition code: CHAMPIONS, LALIGA, PRML or SERIEA"
+    },
+    {
+      "name": "awaygoals",
+      "type": "integer",
+      "description": "Goals scored by the away team"
+    },
+    {
+      "name": "awaygoalsplayer",
+      "type": "string",
+      "description": "Scorers of the away team: {player: minutes}"
+    },
+    {
+      "name": "awayassistplayer",
+      "type": "string",
+      "description": "Assists by the away team: {player: minutes}"
+    },
+    {
+      "name": "awaycardsyellow",
+      "type": "string",
+      "description": "Yellow cards for the away team: {player: minute}"
+    },
+    {
+      "name": "awaycardsred",
+      "type": "string",
+      "description": "Straight red cards for the away team: {player: minute}"
+    },
+    {
+      "name": "awaycardsyellowred",
+      "type": "string",
+      "description": "Second-yellow red cards for the away team: {player: minute}"
+    },
+    {
+      "name": "awaysubstitution",
+      "type": "string",
+      "description": "Substitutions of the away team: {player in: 'player out,minute'}"
+    },
+    {
+      "name": "awayteam",
+      "type": "string",
+      "description": "Name of the away team"
+    },
+    {
+      "name": "awaypossession",
+      "type": "number",
+      "description": "Ball possession of the away team, percent"
+    },
+    {
+      "name": "awayshotsontarget",
+      "type": "integer",
+      "description": "Shots on target by the away team"
+    },
+    {
+      "name": "awaycorners",
+      "type": "integer",
+      "description": "Corners taken by the away team"
+    },
+    {
+      "name": "awayfouls",
+      "type": "integer",
+      "description": "Fouls committed by the away team"
+    },
+    {
+      "name": "awaygoaliesaves",
+      "type": "integer",
+      "description": "Saves by the away team's goalkeeper"
+    },
+    {
+      "name": "dategame",
+      "type": "integer",
+      "description": "Kick-off date and time as a Unix timestamp in milliseconds. The time is the local kick-off time stored as if it were UTC; 00:00 means the time is unknown"
+    },
+    {
+      "name": "shortdate",
+      "type": "date",
+      "description": "Match date, YYYY-MM-DD"
+    },
+    {
+      "name": "season",
+      "type": "string",
+      "description": "Season, YYYY/YYYY"
+    },
+    {
+      "name": "homegoals",
+      "type": "integer",
+      "description": "Goals scored by the home team"
+    },
+    {
+      "name": "homegoalsplayer",
+      "type": "string",
+      "description": "Scorers of the home team: {player: minutes}"
+    },
+    {
+      "name": "homeassistplayer",
+      "type": "string",
+      "description": "Assists by the home team: {player: minutes}"
+    },
+    {
+      "name": "homecardsyellow",
+      "type": "string",
+      "description": "Yellow cards for the home team: {player: minute}"
+    },
+    {
+      "name": "homecardsred",
+      "type": "string",
+      "description": "Straight red cards for the home team: {player: minute}"
+    },
+    {
+      "name": "homecardsyellowred",
+      "type": "string",
+      "description": "Second-yellow red cards for the home team: {player: minute}"
+    },
+    {
+      "name": "homesubstitution",
+      "type": "string",
+      "description": "Substitutions of the home team: {player in: 'player out,minute'}"
+    },
+    {
+      "name": "hometeam",
+      "type": "string",
+      "description": "Name of the home team"
+    },
+    {
+      "name": "homepossession",
+      "type": "number",
+      "description": "Ball possession of the home team, percent"
+    },
+    {
+      "name": "homeshotsontarget",
+      "type": "integer",
+      "description": "Shots on target by the home team"
+    },
+    {
+      "name": "homecorners",
+      "type": "integer",
+      "description": "Corners taken by the home team"
+    },
+    {
+      "name": "homefouls",
+      "type": "integer",
+      "description": "Fouls committed by the home team"
+    },
+    {
+      "name": "homegoaliesaves",
+      "type": "integer",
+      "description": "Saves by the home team's goalkeeper"
+    },
+    {
+      "name": "matchweek",
+      "type": "string",
+      "description": "Matchday number, or knockout round name in the Champions League"
+    },
+    {
+      "name": "attendance",
+      "type": "integer",
+      "description": "Spectators at the match"
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

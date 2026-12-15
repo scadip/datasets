@@ -1,0 +1,462 @@
+{
+  "profile": "tabular-data-package",
+  "name": "scadip-european-football-matches",
+  "title": "European Football Matches Dataset (sample)",
+  "description": "Match-level historical data for the UEFA Champions League, La Liga, Premier League and Serie A. Public sample of the SCADIP football archive.",
+  "homepage": "https://github.com/scadip/datasets/tree/main/football",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "SCADIP Limited",
+      "role": "publisher",
+      "path": "https://www.scadip.com/"
+    }
+  ],
+  "keywords": [
+    "football",
+    "soccer",
+    "champions league",
+    "la liga",
+    "premier league",
+    "serie a",
+    "sports data"
+  ],
+  "resources": [
+    {
+      "name": "champions-league-1955-1956",
+      "path": "champions-league/1955_1956-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1955/1956",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1957-1958",
+      "path": "champions-league/1957_1958-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1957/1958",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1972-1973",
+      "path": "champions-league/1972_1973-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1972/1973",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1974-1975",
+      "path": "champions-league/1974_1975-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1974/1975",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1976-1977",
+      "path": "champions-league/1976_1977-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1976/1977",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1991-1992",
+      "path": "champions-league/1991_1992-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1991/1992",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1996-1997",
+      "path": "champions-league/1996_1997-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1996/1997",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1997-1998",
+      "path": "champions-league/1997_1998-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1997/1998",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-1999-2000",
+      "path": "champions-league/1999_2000-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 1999/2000",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2000-2001",
+      "path": "champions-league/2000_2001-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2000/2001",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2001-2002",
+      "path": "champions-league/2001_2002-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2001/2002",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2002-2003",
+      "path": "champions-league/2002_2003-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2002/2003",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2003-2004",
+      "path": "champions-league/2003_2004-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2003/2004",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2007-2008",
+      "path": "champions-league/2007_2008-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2007/2008",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2008-2009",
+      "path": "champions-league/2008_2009-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2008/2009",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2009-2010",
+      "path": "champions-league/2009_2010-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2009/2010",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2010-2011",
+      "path": "champions-league/2010_2011-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2010/2011",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2011-2012",
+      "path": "champions-league/2011_2012-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2011/2012",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2012-2013",
+      "path": "champions-league/2012_2013-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2012/2013",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2013-2014",
+      "path": "champions-league/2013_2014-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2013/2014",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2014-2015",
+      "path": "champions-league/2014_2015-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2014/2015",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2015-2016",
+      "path": "champions-league/2015_2016-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2015/2016",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2016-2017",
+      "path": "champions-league/2016_2017-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2016/2017",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2017-2018",
+      "path": "champions-league/2017_2018-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2017/2018",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "champions-league-2018-2019",
+      "path": "champions-league/2018_2019-champions-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "UEFA Champions League 2018/2019",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "la-liga-1950-1951",
+      "path": "la-liga/1950_1951-la-liga.csv",
+      "profile": "tabular-data-resource",
+      "title": "La Liga 1950/1951",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "la-liga-1951-1952",
+      "path": "la-liga/1951_1952-la-liga.csv",
+      "profile": "tabular-data-resource",
+      "title": "La Liga 1951/1952",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "la-liga-1952-1953",
+      "path": "la-liga/1952_1953-la-liga.csv",
+      "profile": "tabular-data-resource",
+      "title": "La Liga 1952/1953",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "la-liga-2000-2001",
+      "path": "la-liga/2000_2001-la-liga.csv",
+      "profile": "tabular-data-resource",
+      "title": "La Liga 2000/2001",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "la-liga-2001-2002",
+      "path": "la-liga/2001_2002-la-liga.csv",
+      "profile": "tabular-data-resource",
+      "title": "La Liga 2001/2002",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "la-liga-2002-2003",
+      "path": "la-liga/2002_2003-la-liga.csv",
+      "profile": "tabular-data-resource",
+      "title": "La Liga 2002/2003",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "premier-league-1950-1951",
+      "path": "premier-league/1950_1951-premier-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "Premier League 1950/1951",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "premier-league-1951-1952",
+      "path": "premier-league/1951_1952-premier-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "Premier League 1951/1952",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "premier-league-1952-1953",
+      "path": "premier-league/1952_1953-premier-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "Premier League 1952/1953",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "premier-league-2000-2001",
+      "path": "premier-league/2000_2001-premier-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "Premier League 2000/2001",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "premier-league-2001-2002",
+      "path": "premier-league/2001_2002-premier-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "Premier League 2001/2002",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "premier-league-2002-2003",
+      "path": "premier-league/2002_2003-premier-league.csv",
+      "profile": "tabular-data-resource",
+      "title": "Premier League 2002/2003",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "serie-a-1950-1951",
+      "path": "serie-a/1950_1951-serie-a.csv",
+      "profile": "tabular-data-resource",
+      "title": "Serie A 1950/1951",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "serie-a-1951-1952",
+      "path": "serie-a/1951_1952-serie-a.csv",
+      "profile": "tabular-data-resource",
+      "title": "Serie A 1951/1952",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "serie-a-1952-1953",
+      "path": "serie-a/1952_1953-serie-a.csv",
+      "profile": "tabular-data-resource",
+      "title": "Serie A 1952/1953",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "serie-a-2000-2001",
+      "path": "serie-a/2000_2001-serie-a.csv",
+      "profile": "tabular-data-resource",
+      "title": "Serie A 2000/2001",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "serie-a-2001-2002",
+      "path": "serie-a/2001_2002-serie-a.csv",
+      "profile": "tabular-data-resource",
+      "title": "Serie A 2001/2002",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    },
+    {
+      "name": "serie-a-2002-2003",
+      "path": "serie-a/2002_2003-serie-a.csv",
+      "profile": "tabular-data-resource",
+      "title": "Serie A 2002/2003",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json"
+    }
+  ]
+}

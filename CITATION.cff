@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "SCADIP Datasets"
+abstract: >-
+  Curated historical datasets published by SCADIP as part of its Sports Data API,
+  including match-level data for the UEFA Champions League, La Liga,
+  Premier League and Serie A.
+authors:
+  - name: "SCADIP Limited"
+    website: "https://www.scadip.com/"
+repository-code: "https://github.com/scadip/datasets"
+url: "https://www.scadip.com/"
+license: CC-BY-4.0
+keywords:
+  - football
+  - soccer
+  - sports data
+  - champions league
+  - la liga
+  - premier league
+  - serie a
